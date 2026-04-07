@@ -1,0 +1,18 @@
+{
+  "user_1": {
+    "user_id": "user_1",
+    "gad7_weight": 0.303,
+    "phq9_weight": 0.303,
+    "pss10_weight": 0.395,
+    "asked_question_ids": [
+      "PHQ9_6",
+      "PHQ9_9",
+      "PSS10_9",
+      "PHQ9_2",
+      "PSS10_8",
+      "PSS10_5"
+    ],
+    "last_question_day": "2026-04-07",
+    "questions_delivered_count": 0
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "response_id": "77bdd024",
+    "user_id": "user_1",
+    "question_id": "PHQ9_6",
+    "questionnaire_type": "PHQ9",
+    "question_index": 6,
+    "answer_index": 2,
+    "answer_value": 2,
+    "response_date": "2026-04-07",
+    "timestamp": "2026-04-07T13:27:21.485801"
+  },
+  {
+    "response_id": "81a2b585",
+    "user_id": "user_1",
+    "question_id": "PHQ9_9",
+    "questionnaire_type": "PHQ9",
+    "question_index": 9,
+    "answer_index": 0,
+    "answer_value": 0,
+    "response_date": "2026-04-07",
+    "timestamp": "2026-04-07T13:27:34.941622"
+  },
+  {
+    "response_id": "19e9eafb",
+    "user_id": "user_1",
+    "question_id": "PSS10_9",
+    "questionnaire_type": "PSS10",
+    "question_index": 9,
+    "answer_index": 2,
+    "answer_value": 2,
+    "response_date": "2026-04-07",
+    "timestamp": "2026-04-07T13:27:42.527669"
+  },
+  {
+    "response_id": "066fb377",
+    "user_id": "user_1",
+    "question_id": "PHQ9_2",
+    "questionnaire_type": "PHQ9",
+    "question_index": 2,
+    "answer_index": 1,
+    "answer_value": 1,
+    "response_date": "2026-04-07",
+    "timestamp": "2026-04-07T13:28:40.244228"
+  },
+  {
+    "response_id": "9b3ff48f",
+    "user_id": "user_1",
+    "question_id": "PSS10_8",
+    "questionnaire_type": "PSS10",
+    "question_index": 8,
+    "answer_index": 1,
+    "answer_value": 3,
+    "response_date": "2026-04-07",
+    "timestamp": "2026-04-07T13:28:46.398626"
+  },
+  {
+    "response_id": "11f53101",
+    "user_id": "user_1",
+    "question_id": "PSS10_5",
+    "questionnaire_type": "PSS10",
+    "question_index": 5,
+    "answer_index": 1,
+    "answer_value": 3,
+    "response_date": "2026-04-07",
+    "timestamp": "2026-04-07T13:28:54.068339"
+  }
+]

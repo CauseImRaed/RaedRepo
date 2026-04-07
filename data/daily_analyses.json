@@ -1,0 +1,15 @@
+[
+  {
+    "analysis_date": "2026-04-07",
+    "user_id": "user_1",
+    "mood_score": 12.5,
+    "mood_entry_count": 2,
+    "anxiety_score": null,
+    "depression_score": 33.3,
+    "stress_score": 66.7,
+    "wellbeing_score": 35.0,
+    "risk_level": "moderate",
+    "risk_label_ar": "خطر متوسط",
+    "report_ar": ""
+  }
+]
